@@ -105,6 +105,8 @@ arm_common_ss.add(when: 'CONFIG_SX1', if_true: files('omap_sx1.c'))
 arm_common_ss.add(when: 'CONFIG_VERSATILE', if_true: files('versatilepb.c'))
 arm_common_ss.add(when: 'CONFIG_VEXPRESS', if_true: files('vexpress.c'))
 
+arm_common_ss.add(when: 'CONFIG_MDR1211F1I_SOC', if_true: files('mdr1211f1i_soc.c'))
+
 arm_common_ss.add(files('boot.c'))
 
 hw_arch += {'arm': arm_ss}

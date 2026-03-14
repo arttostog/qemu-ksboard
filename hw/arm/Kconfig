@@ -691,3 +691,9 @@ config ARMSSE
     select UNIMP
     select SSE_COUNTER
     select SSE_TIMER
+
+config MDR1211F1I_SOC
+    bool
+    default y
+    depends on TCG && ARM
+    select ARM_V7M
